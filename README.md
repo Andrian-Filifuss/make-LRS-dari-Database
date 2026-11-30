@@ -1,9 +1,7 @@
 # make-LRS-dari-Database
 to ensure the database appears well-structured and easy to read for data retrieval and future development
 
-#berikut contoh gambar
+#berikut contoh gambar dari LRS
 
-## Diagram Use Case
-
-![Diagram Use Case](Documents\DRAW_io_ERD)
+![Diagram ERD](dokumentasi/diagram-erd.svg)
 
