@@ -3,5 +3,5 @@ to ensure the database appears well-structured and easy to read for data retriev
 
 #berikut contoh gambar dari LRS
 
-![Diagram ERD](dokumentasi/diagram-erd.svg)
+![Diagram ERD](/ERD_RETAIL_ENTERPRISE.drawio.svg)
 
